@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-05-11T19:41:00Z",
+  "_captured_run_id": "r_019e17144dba71f08c67efd28542b6ff",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote itemlist (5 rows, 2 columns)",
+    "Wrote itemformat (5 rows, 5 columns)",
+    "CNTLIN: Loaded 5 format entries from itemformat"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

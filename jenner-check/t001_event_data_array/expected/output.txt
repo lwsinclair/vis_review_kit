@@ -1,0 +1,27 @@
+                                   Event timeline coordinates (shifted to 1..N grid)                                    
+
+  Obs  SUBJID          AETERM  AESTDY  AEENDY  ST  EN
+    1  AAA     Adverse Event1       1       5   4   8
+    2  AAA     Adverse Event2       3       8   6  11
+    3  BBB     Adverse Event1       2      30   5  33
+    4  BBB     Adverse Event2      -2       3   1   6
+    5  BBB     Adverse Event3       4           7
+    6  CCC     Adverse Event1      15      20  18  23
+
+                                           Event-type and per-subject counts                                            
+
+                                                   The FREQ Procedure
+
+                                            Cumulative    Cumulative
+AETERM            Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Adverse Event1            3     50.00            3        50.00
+Adverse Event2            2     33.33            5        83.33
+Adverse Event3            1     16.67            6       100.00
+
+                                    Cumulative    Cumulative
+SUBJID    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+AAA               2     33.33            2        33.33
+BBB               3     50.00            5        83.33
+CCC               1     16.67            6       100.00

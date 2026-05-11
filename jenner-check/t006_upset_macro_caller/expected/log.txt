@@ -1,0 +1,61 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA demodata
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote demodata (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA __upset1
+
+
+NOTE: Read 15 rows from demodata.
+NOTE: Wrote __upset1 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=__upset1
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 15 rows from __upset1.
+NOTE: Wrote __upset2 (15 rows, 3 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC FREQ
+NOTE: Output dataset single_count has 5 observations and 8 variables.
+NOTE: ODS plot written: freq_mosaic_itemnum_itemname.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC TRANSPOSE data=__upset2
+
+NOTE: Created 7 rows.
+NOTE: Output written to ./work/__upset3.avro.
+NOTE: DATA __upset4
+
+
+NOTE: Read 7 rows from __upset3.
+NOTE: Wrote __upset4 (7 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset comb_count has 6 observations and 5 variables.
+NOTE: ODS plot written: freq_comb.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=comb_count
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 6 rows from comb_count.
+NOTE: Wrote comb_count (6 rows, 5 columns).
+NOTE: NOEQUALS option acknowledged. Note: Jenner uses stable sort, so original order of ties is always preserved.
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=single_count
+
+NOTE: PROC PRINT completed: 5 observations printed, 8 variables
+NOTE: PROC PRINT data=comb_count
+
+NOTE: PROC PRINT completed: 6 observations printed, 5 variables

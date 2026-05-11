@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_event_gantt_sgplot",
+  "source_file": "vis_review_kit/06_macros/event_gant_excel.sas",
+  "source_blob_sha": "6f1c167dfcb1c935af522b282199f6159f289021",
+  "source_commit": "ed3fc4ed2336c5e72df3d65e60a3f6a15001f982",
+  "tier": "real_data",
+  "notes": "Same dummy AE dataset the upstream macro builds internally; the Excel + ODS RWI Gantt rendering is replaced with an SVG-based PROC SGPLOT HIGHLOW chart of the same per-row spans."
+}

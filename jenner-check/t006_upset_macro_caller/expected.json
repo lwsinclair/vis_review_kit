@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-05-11T19:42:00Z",
+  "_captured_run_id": "r_019e1714ed907f7097dab45d69b9ef1c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote demodata (15 rows, 3 columns)",
+    "Wrote __upset2 (15 rows, 3 columns)",
+    "Wrote __upset4 (7 rows, 7 columns)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

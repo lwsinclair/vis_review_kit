@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_event_data_array",
+  "source_file": "vis_review_kit/06_macros/event_gant_excel.sas",
+  "source_blob_sha": "6f1c167dfcb1c935af522b282199f6159f289021",
+  "source_commit": "ed3fc4ed2336c5e72df3d65e60a3f6a15001f982",
+  "tier": "real_data",
+  "notes": "Day-wise array logic from %event_gant_excel; uses the dummy AE dataset the macro creates internally. Replaced two-arg min(a,b) SQL form with single-arg + macro arithmetic."
+}

@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-05-11T19:39:00Z",
+  "_captured_run_id": "r_019e171173b07f91b993942d161b282e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Macro variable MIN_ST = -2",
+    "Macro variable MAX_EN = 30",
+    "NOTE: range  = 33",
+    "Wrote wk1 (6 rows, 46 columns)",
+    "PROC PRINT completed: 6 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

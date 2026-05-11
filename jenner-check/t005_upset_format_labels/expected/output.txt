@@ -1,0 +1,30 @@
+                                               itemlist — distinct items                                                
+
+  Obs  ITEMNUM     ITEMNAME
+    1        1  Rhinorrhoea
+    2        2  Fatigue
+    3        3  Sore_throat
+    4        4  Cough
+    5        5  Fever
+
+                                          itemformat — CNTLIN control dataset                                           
+
+  Obs  ITEMNUM     ITEMNAME     FMTNAME  START        LABEL
+    1        1  Rhinorrhoea  itemformat      1  Rhinorrhoea
+    2        2  Fatigue      itemformat      2  Fatigue
+    3        3  Sore_throat  itemformat      3  Sore_throat
+    4        4  Cough        itemformat      4  Cough
+    5        5  Fever        itemformat      5  Fever
+
+                                     Per-item frequency, formatted with itemformat.                                     
+
+                                                   The FREQ Procedure
+
+                                     Cumulative    Cumulative
+ITEMNUM    Frequency    Percent     Frequency      Percent
+----------------------------------------------------------------
+1                  3     25.00            3        25.00
+2                  2     16.67            5        41.67
+3                  2     16.67            7        58.33
+4                  3     25.00           10        83.33
+5                  2     16.67           12       100.00

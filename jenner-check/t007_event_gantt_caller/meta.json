@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_event_gantt_caller",
+  "source_file": "vis_review_kit/06_macros/event_gant_excel.sas",
+  "source_blob_sha": "6f1c167dfcb1c935af522b282199f6159f289021",
+  "source_commit": "ed3fc4ed2336c5e72df3d65e60a3f6a15001f982",
+  "tier": "real_data",
+  "notes": "Exercises the parameter-binding contract of %event_gant_excel through a smaller %event_table that takes the same five column-name parameters. Renders the resulting horizontal-span timeline as an SVG via PROC SGPLOT HIGHLOW."
+}

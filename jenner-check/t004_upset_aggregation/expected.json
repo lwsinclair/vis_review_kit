@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-05-11T19:40:00Z",
+  "_captured_run_id": "r_019e1713bd9e7df380c69dd727f838f8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote testdata_upset (23 rows, 3 columns)",
+    "Wrote upset2 (23 rows, 3 columns)",
+    "Wrote upset4 (10 rows, 9 columns)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

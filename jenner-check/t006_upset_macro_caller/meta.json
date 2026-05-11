@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_upset_macro_caller",
+  "source_file": "vis_review_kit/06_macros/upset_plot.sas",
+  "source_blob_sha": "ce3fadbd483970d025ab9222e12df94ca0263bdb",
+  "source_commit": "ed3fc4ed2336c5e72df3d65e60a3f6a15001f982",
+  "tier": "real_data",
+  "notes": "Exercises the macro-parameter binding contract of %upset_plot via a smaller %upset_summary that produces the same two summary datasets. Caller signature matches the README example (data=demodata, personID=SUBJID, itemnum=symptom_code, itemname=symptom_label)."
+}

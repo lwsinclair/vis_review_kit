@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_upset_aggregation",
+  "source_file": "vis_review_kit/06_macros/upset_plot.sas",
+  "source_blob_sha": "ce3fadbd483970d025ab9222e12df94ca0263bdb",
+  "source_commit": "ed3fc4ed2336c5e72df3d65e60a3f6a15001f982",
+  "tier": "real_data",
+  "notes": "Data-prep pipeline from %upset_plot: SORT NODUPKEY -> per-item counts -> TRANSPOSE wide -> combination-string DATA step -> per-combination counts. Replaced rand-based test data with a fixed equivalent; replaced 'do over ar' with the dim(ar) form; used PROC FREQ OUT= for the count-and-rename step."
+}

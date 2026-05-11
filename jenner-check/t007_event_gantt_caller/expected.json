@@ -1,0 +1,21 @@
+{
+  "_captured_at": "2026-05-11T19:43:00Z",
+  "_captured_run_id": "r_019e1716a1e57ab2a9bc3db3cf25c0b7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "Wrote ae (6 rows, 4 columns)",
+    "Macro variable MIN_ST = -2",
+    "Macro variable MAX_EN = 30",
+    "Wrote wk1 (6 rows, 7 columns)",
+    "PROC SGPLOT output written to: ./ods_output/sgplot.svg"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

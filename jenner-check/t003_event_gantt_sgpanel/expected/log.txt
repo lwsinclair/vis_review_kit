@@ -1,0 +1,15 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA dummy
+
+
+NOTE: Wrote dummy (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+WARNING: Unrecognized statement in PROC SGPANEL: Ident("title2"), skipping.
+NOTE: PROC SGPANEL data=dummy
+
+NOTE: PROC SGPANEL output written to: ./ods_output/sgpanel.svg
